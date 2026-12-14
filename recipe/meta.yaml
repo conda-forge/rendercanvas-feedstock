@@ -1,4 +1,4 @@
-{% set version = "3.1.1" %}
+{% set version = "3.1.2" %}
 
 package:
   name: rendercanvas
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/r/rendercanvas/rendercanvas-{{ version }}.tar.gz
-  sha256: d41e390538b38e24b56919ef0d0267ef47e9f63f772f51b916c07c5dbc77db00
+  sha256: 38114bf2ee35af26293081b7f869f7d128de97a02a6e98716a0ac16f278642a3
 
 build:
   noarch: python
